@@ -1,0 +1,1 @@
+Utility helpers live here. authMiddleware verifies JWT token on protected routes.
